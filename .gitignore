@@ -1,0 +1,35 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+TestResults/
+
+# Node / PCF / code apps
+node_modules/
+out/
+dist/
+generated/
+
+# Artefacte de soluție (se generează din surse)
+*.zip
+src/solutions/**/bin/
+src/solutions/**/obj/
+
+# Secrete — NICIODATĂ în repository
+secrets.json
+*.pfx
+*.p12
+*.cer
+.env
+.env.*
+appsettings.*.local.json
+local.settings.json
+postman/*.local.json
+postman/*secret*
+
+# Diverse
+.DS_Store
+Thumbs.db
+*.log
